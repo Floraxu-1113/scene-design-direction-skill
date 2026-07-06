@@ -1,0 +1,4 @@
+interface:
+  display_name: "影视场景设定指导"
+  short_description: "从剧本或小说提取关键场景并生成场景设定生图 Prompt"
+  default_prompt: "请根据以下文本生成影视场景设定指导输出："
